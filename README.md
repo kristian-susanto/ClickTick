@@ -1,6 +1,6 @@
-# ClickPulse — Responsive Click Counter Web Application
+# ClickTick — Responsive Click Counter Web Application
 
-ClickPulse is a lightweight, responsive, and accessible click counter web application built with **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**. It allows users to track counts effortlessly using on-screen controls or keyboard shortcuts, complete with dark mode and optional browser `localStorage` persistence.
+ClickTick is a lightweight, responsive, and accessible click counter web application built with **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**. It allows users to track counts effortlessly using on-screen controls or keyboard shortcuts, complete with dark mode and optional browser `localStorage` persistence.
 
 ---
 
@@ -50,7 +50,7 @@ No build tools, package managers, or backend servers are required to run this pr
 ## 📁 Project Structure
 
 ```text
-clickpulse-counter/
+clicktick-counter/
 ├── index.html      # Complete single-file application (HTML, Tailwind styling, and JS logic)
 └── README.md       # Project documentation
 ```
